@@ -15,9 +15,3 @@ I'm Adib, a 15-year-old from Bangladesh who's into computers, tech, and figuring
 I like building things, and thinking about how things look, function, how they're designed, and how I can make them better.
 
 Still learning.
-
-#
-<p align="center">
-  <img align="top" src="./profile/stats.svg" alt="Stats" />
-  <img align="top" src="./profile/top-langs.svg" alt="Top Languages" />
-</p>
